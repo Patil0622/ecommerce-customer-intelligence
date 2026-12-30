@@ -21,28 +21,8 @@ The dataset contains information about invoices, products, quantities, transacti
 
 **Note:** The original dataset is stored separately from the cleaned dataset.
 
-# E-Commerce Sales & Customer Intelligence
 
-## Project Overview
 
-This project analyzes e-commerce sales data to understand sales performance, customer purchasing behavior, and product trends.
-
-The main goal is to extract meaningful business insights from raw transaction data using Python, Pandas, Matplotlib, and Seaborn.
-
-The analysis includes data quality investigation, data cleaning, exploratory data analysis, customer analysis, and data visualization.
-
-## Dataset Information
-
-- **Dataset:** Online Retail Dataset
-- **Source:** UCI Machine Learning Repository
-- **Data Type:** E-commerce transaction data
-- **Time Period:** December 2010 – December 2011
-- **Original Records:** 541,909
-- **Columns:** 8
-
-The dataset contains information about invoices, products, quantities, transaction dates, prices, customers, and countries.
-
-**Note:** The original dataset is stored separately from the cleaned dataset.
 
 ## Tools & Technologies
 
@@ -55,39 +35,9 @@ The dataset contains information about invoices, products, quantities, transacti
 - **VS Code:** Development environment
 - **Excel:** Dataset storage and inspection
 
-# E-Commerce Sales & Customer Intelligence
 
-## Project Overview
 
-This project analyzes e-commerce sales data to understand sales performance, customer purchasing behavior, and product trends.
 
-The main goal is to extract meaningful business insights from raw transaction data using Python, Pandas, Matplotlib, and Seaborn.
-
-The analysis includes data quality investigation, data cleaning, exploratory data analysis, customer analysis, and data visualization.
-
-## Dataset Information
-
-- **Dataset:** Online Retail Dataset
-- **Source:** UCI Machine Learning Repository
-- **Data Type:** E-commerce transaction data
-- **Time Period:** December 2010 – December 2011
-- **Original Records:** 541,909
-- **Columns:** 8
-
-The dataset contains information about invoices, products, quantities, transaction dates, prices, customers, and countries.
-
-**Note:** The original dataset is stored separately from the cleaned dataset.
-
-## Tools & Technologies
-
-- **Python:** Main programming language
-- **Pandas:** Data manipulation and analysis
-- **NumPy:** Numerical operations
-- **Matplotlib:** Data visualization
-- **Seaborn:** Statistical data visualization
-- **Jupyter Notebook:** Analysis and documentation
-- **VS Code:** Development environment
-- **Excel:** Dataset storage and inspection
 
 ## Project Workflow
 
