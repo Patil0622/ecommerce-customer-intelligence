@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-This project analyzes e-commerce sales data to understand sales performance, customer purchasing behavior, and product trends.
+This project analyzes real-world e-commerce transaction data to understand sales performance, customer purchasing behavior, and product trends.
 
-The main goal is to extract meaningful business insights from raw transaction data using Python, Pandas, Matplotlib, and Seaborn.
+The objective is to transform raw transaction data into meaningful business insights using Python, SQL, and Power BI.
 
-The analysis includes data quality investigation, data cleaning, exploratory data analysis, customer analysis, and data visualization.
+The project covers data quality investigation, data cleaning, exploratory data analysis, SQL-based business analysis, and interactive dashboard development.
 
 ## Dataset Information
 
@@ -17,58 +17,51 @@ The analysis includes data quality investigation, data cleaning, exploratory dat
 - **Original Records:** 541,909
 - **Columns:** 8
 
-The dataset contains information about invoices, products, quantities, transaction dates, prices, customers, and countries.
-
-**Note:** The original dataset is stored separately from the cleaned dataset.
-
-
-
+The dataset contains invoice details, products, quantities, transaction dates, prices, customer IDs, and countries.
 
 ## Tools & Technologies
 
-- **Python:** Main programming language
-- **Pandas:** Data manipulation and analysis
+- **Python:** Data analysis and cleaning
+- **Pandas:** Data manipulation
 - **NumPy:** Numerical operations
-- **Matplotlib:** Data visualization
-- **Seaborn:** Statistical data visualization
+- **Matplotlib & Seaborn:** Data visualization
+- **SQL / MySQL:** Business analysis and querying
+- **Power BI:** Interactive dashboard development
 - **Jupyter Notebook:** Analysis and documentation
 - **VS Code:** Development environment
-- **Excel:** Dataset storage and inspection
-
-
-
-
+- **Git & GitHub:** Version control and project hosting
 
 ## Project Workflow
 
 1. **Data Quality Investigation:** Examined missing values, duplicate records, data types, and unusual transactions.
-2. **Data Cleaning:** Handled duplicate records, missing values, and data inconsistencies while preserving important transaction information.
-3. **Exploratory Data Analysis:** Analyzed overall sales, orders, customers, products, and countries.
-4. **Customer Analysis:** Investigated customer revenue, order frequency, and purchasing behavior.
-5. **Data Visualization:** Created charts to understand monthly sales, country performance, product performance, and customer trends.
-6. **Business Insights:** Summarized important findings and identified potential business opportunities.
+2. **Data Cleaning:** Handled duplicate records, missing values, and data inconsistencies.
+3. **Exploratory Data Analysis:** Analyzed sales, orders, customers, products, and countries using Python.
+4. **SQL Business Analysis:** Used SQL queries to investigate customer purchasing behavior, sales performance, and business trends.
+5. **Customer Analysis:** Examined customer revenue, order frequency, and repeat purchasing behavior.
+6. **Power BI Dashboard:** Developed a three-page interactive dashboard for business reporting.
+7. **Business Insights:** Identified important trends and opportunities to support business decisions.
 
 ## Key Business Insights
 
-- **Total Revenue:** £10,642,110.80
-- **Total Orders:** 19,960
-- **Total Customers:** 4,338
+- **Total Revenue:** Approximately £10.64 million
+- **Total Orders:** 22,064
+- **Total Customers:** 4,339
 - **Top Revenue Country:** United Kingdom
 - **Top Revenue Product:** REGENCY CAKESTAND 3 TIER
-- **Top Revenue Customer:** Customer 14646
 - **Highest Sales Month:** November 2011
-- **Highest Revenue Day:** Thursday
+- **Repeat Customers:** 2,845
+- **Repeat Customer Rate:** 65.58%
 
 ### Additional Findings
 
 - The United Kingdom contributed approximately 84.6% of total revenue.
 - Product 23843 recorded the highest sales quantity.
-- Customer 12748 placed the highest number of orders (209).
+- Customer 12748 placed the highest number of orders.
 - High-revenue customers and frequent customers are not always the same.
 
-## Visualizations
+## Python Visualizations
 
-The following charts were created using Matplotlib to understand sales and customer trends.
+The following visualizations were created using Python to understand sales and customer trends.
 
 ### 1. Monthly Sales Revenue
 ![Monthly Sales Revenue](reports/visualizations/monthly_revenue.png)
@@ -91,15 +84,32 @@ The following charts were created using Matplotlib to understand sales and custo
 ### 7. Top 10 Customers by Order Frequency
 ![Top 10 Customers by Order Frequency](reports/visualizations/top_10_customers_orders.png)
 
+## Power BI Dashboard
+
+An interactive three-page Power BI dashboard was developed to explore sales performance and customer intelligence.
+
+### Page 1: Executive Overview
+
+![Executive Overview](dashboard/Screenshots/first%20page.png)
+
+### Page 2: Sales Performance
+
+![Sales Performance](dashboard/Screenshots/second%20page.png)
+
+### Page 3: Customer Intelligence
+
+![Customer Intelligence](dashboard/Screenshots/third%20page.png)
+
+**Power BI File:** [Download the dashboard](dashboard/ecommerce_customer_intelligence.pbix)
 
 ## Conclusion
 
-This project demonstrates how Python can be used to analyze real-world e-commerce transaction data and extract meaningful business insights.
+This project demonstrates an end-to-end data analysis workflow using Python, SQL, and Power BI.
 
-Through data cleaning, exploratory data analysis, customer analysis, and visualization, the project identifies important sales trends, high-performing products, key markets, and valuable customers.
+By combining data cleaning, exploratory analysis, SQL queries, and interactive visualizations, the project identifies important sales trends, high-performing products, key markets, and valuable customers.
 
-The findings can help businesses make better decisions regarding inventory planning, marketing strategies, and customer retention.
+These insights can help businesses make informed decisions regarding inventory planning, marketing strategies, and customer retention.
 
 ## Author
 
-Data Science Student | Python | Data Analysis | Data Visualization
+Data Science Student | Python | SQL | Power BI | Data Analysis | Data Visualization
